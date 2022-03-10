@@ -1,0 +1,1 @@
+Realizado a construção deste sistema com base na formação do Alura Sobre API com ASP NET Core 
